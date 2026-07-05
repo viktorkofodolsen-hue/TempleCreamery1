@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Temple Creamery — Your Friendly Local Ice Cream Bar</title>
+<meta name="description" content="Soft-serve blended live with your favorite cereal. Temple Creamery, Dubai — Al Wasl Road and Al Khawaneej Walk Mall." />
+<link rel="icon" type="image/png" href="assets/logo-orange.png" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Oswald:wght@400;500;600&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<a class="visually-hidden" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="nav__brand" href="#top" aria-label="Temple Creamery home">
+      <img class="nav__logo-img" src="assets/logo-orange.png" alt="" width="200" height="56" />
+      <span class="nav__brand-text">Creamery</span>
+    </a>
+
+    <nav class="nav__links" aria-label="Primary">
+      <a href="menu.html">Menu</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="protein-swirl.html">Protein Swirl</a>
+      <a href="#locations">Locations</a>
+      <a href="#story">Our Story</a>
+    </nav>
+
+    <a class="nav__social" href="https://www.instagram.com/templecreamery/" target="_blank" rel="noopener" aria-label="Temple Creamery on Instagram">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5.5"/><circle cx="12" cy="12" r="4.4"/><circle cx="17.6" cy="6.4" r="1.1" fill="currentColor" stroke="none"/></svg>
+    </a>
+
+    <a class="btn btn--primary nav__cta" href="#locations">Order Now</a>
+
+    <button class="nav__toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile">
+    <a href="menu.html">Menu</a>
+    <a href="gallery.html">Ice Cream Gallery</a>
+    <a href="protein-swirl.html">Protein Swirl</a>
+    <a href="#locations">Locations</a>
+    <a href="#story">Our Story</a>
+    <a href="https://www.instagram.com/templecreamery/" target="_blank" rel="noopener">Instagram</a>
+    <a href="#locations">Order Now</a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="wrap hero__grid">
+      <div class="hero__copy">
+        <p class="eyebrow reveal">Dubai · Al Wasl Road · Al Khawaneej Walk Mall</p>
+        <h1 class="hero__title reveal reveal--delay1">
+          Cereal,<br />
+          swirled<br />
+          <span class="line3">soft.</span>
+        </h1>
+        <p class="lede hero__lede reveal reveal--delay2">
+          We blend real cereal into house-recipe soft-serve, right in front of you, then pile it
+          with whatever your childhood self would've asked for. This is Temple Creamery — your
+          friendly local ice cream bar.
+        </p>
+        <div class="hero__ctas reveal reveal--delay3">
+          <a class="btn btn--primary" href="#menu">See Today's Swirl</a>
+          <a class="link-arrow" href="#locations">Find a shop →</a>
+        </div>
+      </div>
+
+      <div class="hero__visual reveal reveal--delay2" aria-hidden="false">
+        <svg class="sunburst" viewBox="0 0 200 200" role="presentation" aria-hidden="true">
+          <path fill="#f15e3b" opacity="0.16" d="M100 0 L112 70 L170 30 L132 90 L200 100 L132 110 L170 170 L112 130 L100 200 L88 130 L30 170 L68 110 L0 100 L68 90 L30 30 L88 70 Z"/>
+        </svg>
+        <figure class="hero__mascot">
+          <img src="assets/mascot-running.webp" alt="Temple Creamery's sun mascot running with a cup of soft-serve" width="1500" height="1462" />
+        </figure>
+      </div>
+    </div>
+
+    <div class="wave wave--hero" aria-hidden="true">
+      <svg viewBox="0 0 1200 200" preserveAspectRatio="none">
+        <path d="M0,120 C100,80 200,160 300,120 C400,80 500,160 600,120 C700,80 800,160 900,120 C1000,80 1100,160 1200,120 L1200,200 L0,200 Z" fill="#f15e3b"/>
+        <path d="M0,120 C100,80 200,160 300,120 C400,80 500,160 600,120 C700,80 800,160 900,120 C1000,80 1100,160 1200,120" fill="none" stroke="#8f2f18" stroke-width="6" stroke-linecap="round" opacity="0.45"/>
+        <path d="M0,112 C100,72 200,152 300,112 C400,72 500,152 600,112 C700,72 800,152 900,112 C1000,72 1100,152 1200,112" fill="none" stroke="#fff8ef" stroke-width="10" stroke-linecap="round" opacity="0.9"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ============ TODAY'S SWIRL / MENU ============ -->
+  <section class="menu-section section-pad" id="menu">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">From the counter</p>
+        <h2>Today's swirl</h2>
+        <p class="lede">A running list of what's actually good right now. Everything starts with
+          our house-recipe vanilla — the cereal, cake, and cookie do the rest.</p>
+      </div>
+
+      <div class="menu-grid">
+        <article class="cup-card">
+          <div class="cup-card__photo">
+            <img src="assets/cup-fruity.webp" alt="Soft-serve topped with Fruity Pebbles cereal pieces" width="550" height="550" loading="lazy" />
+          </div>
+          <div class="cup-card__row">
+            <h3 class="cup-card__name">The Road Trip</h3>
+            <span class="price-badge">36.75</span>
+          </div>
+          <p class="cup-card__desc">Cinnamon Toast Crunch swirled into our house-recipe vanilla ice cream.</p>
+        </article>
+
+        <article class="cup-card">
+          <div class="cup-card__photo">
+            <img src="assets/cup-cocoa-puff.webp" alt="Soft-serve topped with cocoa puff cereal balls" width="550" height="550" loading="lazy" />
+          </div>
+          <div class="cup-card__row">
+            <h3 class="cup-card__name">Captain's Choice</h3>
+            <span class="price-badge">36.75</span>
+          </div>
+          <p class="cup-card__desc">A double dose of Captain Crunch Berry cereal, no more, no less.</p>
+        </article>
+
+        <article class="cup-card">
+          <div class="cup-card__photo">
+            <img src="assets/cup-ruffle.webp" alt="Soft-serve topped with a ruffled potato chip" width="550" height="550" loading="lazy" />
+          </div>
+          <div class="cup-card__row">
+            <h3 class="cup-card__name">The Ruffle</h3>
+            <span class="price-badge">42</span>
+          </div>
+          <p class="cup-card__desc">Ruffle chips, peanut butter, and Reese's cups. Salty wins here.</p>
+        </article>
+
+        <article class="cup-card">
+          <div class="cup-card__photo">
+            <img src="assets/cup-brownie.webp" alt="Soft-serve topped with a brownie chunk" width="550" height="550" loading="lazy" />
+          </div>
+          <div class="cup-card__row">
+            <h3 class="cup-card__name">The Brownie</h3>
+            <span class="price-badge">42</span>
+          </div>
+          <p class="cup-card__desc">A Tablier 88 brownie blended into our house-recipe vanilla ice cream.</p>
+        </article>
+      </div>
+
+      <div class="menu-cta">
+        <a class="btn btn--ghost" href="menu.html">See the full menu →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MIX-INS ============ -->
+  <section class="mixins-section section-pad" id="mixins">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow eyebrow--blue">Cup o' cereal, 15.75 · Build your own, 36.75</p>
+        <h2>Pick your mix-in</h2>
+        <p class="lede">Any two, straight into the swirl. This is the wall the regulars raid first.</p>
+      </div>
+
+      <div class="tag-cloud">
+        <span class="tag"><span class="tag__dot" style="background:#f15e3b"></span>Cinnamon Toast Crunch</span>
+        <span class="tag"><span class="tag__dot" style="background:#0c78bc"></span>Captain Crunch Berries</span>
+        <span class="tag"><span class="tag__dot" style="background:#00ae34"></span>Reese's Puffs</span>
+        <span class="tag"><span class="tag__dot" style="background:#f15e3b"></span>Rice Krispies</span>
+        <span class="tag"><span class="tag__dot" style="background:#3d2214"></span>Cocoa Puffs</span>
+        <span class="tag"><span class="tag__dot" style="background:#0c78bc"></span>Trix</span>
+        <span class="tag"><span class="tag__dot" style="background:#3d2214"></span>KitKat</span>
+        <span class="tag"><span class="tag__dot" style="background:#000"></span>Oreo</span>
+        <span class="tag"><span class="tag__dot" style="background:#f2b1cf"></span>Golden Graham</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LOCATIONS ============ -->
+  <section class="locations-section section-pad" id="locations">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Two shops, one obsession</p>
+        <h2>Come find us</h2>
+        <p class="lede">Both counters swirl to order — walk in, or use Get Directions and we'll see you soon.</p>
+      </div>
+
+      <div class="locations-grid">
+        <article class="location-card">
+          <div class="location-card__photo">
+            <img src="assets/al-wasl-shop.webp" alt="Temple Creamery storefront on Al Wasl Road, lit sign above a checkered tile counter" loading="lazy" />
+          </div>
+          <div class="location-card__body">
+            <h3>Al Wasl Road</h3>
+            <div class="location-card__hours">
+              <div class="day-row"><span>Sun – Thu</span><span>11 AM – 11 PM</span></div>
+              <div class="day-row"><span>Fri – Sat</span><span>11 AM – 12 AM</span></div>
+            </div>
+            <a class="link-arrow" href="https://www.google.com/maps/place/Temple+Creamery/@25.1585324,55.2158941,759m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3e5f6bb6ce862853:0x67f703a2f07e4ff5!8m2!3d25.1585276!4d55.2184744!16s%2Fg%2F11p60p9w0g" target="_blank" rel="noopener">Get directions →</a>
+          </div>
+        </article>
+
+        <article class="location-card">
+          <div class="location-card__photo">
+            <img src="assets/al-khawaneej-shop.webp" alt="Temple Creamery counter at Al Khawaneej Walk Mall with cereal boxes displayed above" loading="lazy" />
+          </div>
+          <div class="location-card__body">
+            <h3>Al Khawaneej Walk Mall</h3>
+            <div class="location-card__hours">
+              <div class="day-row"><span>Sun – Wed</span><span>10 AM – 10 PM</span></div>
+              <div class="day-row"><span>Thu – Sat</span><span>10 AM – 12 AM</span></div>
+            </div>
+            <a class="link-arrow" href="https://maps.app.goo.gl/r6bS455dHjFdGUzA7" target="_blank" rel="noopener">Get directions →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ INSTAGRAM ============ -->
+  <section class="instagram-section section-pad">
+    <div class="wrap">
+      <div class="instagram-card">
+        <div class="instagram-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#14110d" stroke-width="1.8">
+            <rect x="2" y="2" width="20" height="20" rx="5.5"/>
+            <circle cx="12" cy="12" r="4.4"/>
+            <circle cx="17.6" cy="6.4" r="1.1" fill="#14110d" stroke="none"/>
+          </svg>
+        </div>
+        <p class="eyebrow">@templecreamery</p>
+        <h2 class="h3">Weekend specials drop on Instagram first</h2>
+        <p class="lede" style="max-width: 48ch;">Limited swirls, one-off mix-ins, and the odd
+          surprise restock only get announced on our feed — no email list, no notifications.
+          Follow along so you don't show up to a sold-out flavor.</p>
+        <a class="btn btn--primary" href="https://www.instagram.com/templecreamery/" target="_blank" rel="noopener">Follow @templecreamery</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STORY ============ -->
+  <section class="story-section section-pad" id="story">
+    <div class="wrap story-grid">
+      <div>
+        <div class="story-badge">
+          <img src="assets/mascot-running.webp" alt="" width="66" />
+        </div>
+        <p class="eyebrow eyebrow--on-dark">Since day one</p>
+        <h2>Our story</h2>
+      </div>
+      <div>
+        <p class="story-tagline">"Your friendly local cereal dealers."</p>
+        <div class="story-copy">
+          <p>Temple Creamery started with one idea: the best part of a childhood breakfast was
+            never the milk. It was what happened at the bottom of the bowl once the cereal went
+            soft. We built a soft-serve bar around that exact moment.</p>
+          <p>Every cup starts with a house-recipe vanilla, blended live with the cereal, cake, or
+            cookie you point at — then finished with whatever's on the wall that day. No syrups
+            standing in for the real thing.</p>
+          <p>Two counters in Dubai so far, both built to order, both running on the same
+            house-recipe base since we opened the first hatch.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img class="footer-logo" src="assets/logo-orange.png" alt="Temple Creamery" width="180" height="50" />
+        <p>Your friendly local ice cream bar. Soft-serve, swirled live, in Al Wasl Road and Al
+          Khawaneej Walk Mall, Dubai.</p>
+        <a class="footer-social" href="https://www.instagram.com/templecreamery/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5.5"/><circle cx="12" cy="12" r="4.4"/><circle cx="17.6" cy="6.4" r="1.1" fill="currentColor" stroke="none"/></svg>
+          Instagram
+        </a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="menu.html">Full Menu</a></li>
+          <li><a href="gallery.html">Ice Cream Gallery</a></li>
+          <li><a href="protein-swirl.html">Protein Swirl</a></li>
+          <li><a href="#story">Our Story</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Visit</h4>
+        <ul>
+          <li><a href="https://www.google.com/maps/place/Temple+Creamery/@25.1585324,55.2158941,759m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3e5f6bb6ce862853:0x67f703a2f07e4ff5!8m2!3d25.1585276!4d55.2184744!16s%2Fg%2F11p60p9w0g" target="_blank" rel="noopener">Al Wasl Road</a></li>
+          <li><a href="https://maps.app.goo.gl/r6bS455dHjFdGUzA7" target="_blank" rel="noopener">Al Khawaneej Walk Mall</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Temple Creamery. All swirls reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

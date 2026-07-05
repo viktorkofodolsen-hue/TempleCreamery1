@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Menu — Temple Creamery</title>
+<meta name="description" content="The full Temple Creamery menu — house-recipe soft-serve swirled with real cereal, cookies, and cake — plus the Gym Swirls protein menu." />
+<link rel="icon" type="image/png" href="assets/logo-orange.png" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Oswald:wght@400;500;600&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<a class="visually-hidden" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="nav__brand" href="index.html" aria-label="Temple Creamery home">
+      <img class="nav__logo-img" src="assets/logo-orange.png" alt="" width="200" height="56" />
+      <span class="nav__brand-text">Creamery</span>
+    </a>
+
+    <nav class="nav__links" aria-label="Primary">
+      <a href="menu.html" aria-current="page">Menu</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="protein-swirl.html">Protein Swirl</a>
+      <a href="index.html#locations">Locations</a>
+      <a href="index.html#story">Our Story</a>
+    </nav>
+
+    <a class="nav__social" href="https://www.instagram.com/templecreamery/" target="_blank" rel="noopener" aria-label="Temple Creamery on Instagram">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5.5"/><circle cx="12" cy="12" r="4.4"/><circle cx="17.6" cy="6.4" r="1.1" fill="currentColor" stroke="none"/></svg>
+    </a>
+
+    <a class="btn btn--primary nav__cta" href="index.html#locations">Order Now</a>
+
+    <button class="nav__toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile">
+    <a href="menu.html">Menu</a>
+    <a href="gallery.html">Ice Cream Gallery</a>
+    <a href="protein-swirl.html">Protein Swirl</a>
+    <a href="index.html#locations">Locations</a>
+    <a href="index.html#story">Our Story</a>
+    <a href="https://www.instagram.com/templecreamery/" target="_blank" rel="noopener">Instagram</a>
+    <a href="index.html#locations">Order Now</a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="eyebrow">Everything on the wall</p>
+      <h1 class="h1">The menu</h1>
+      <p class="lede">Every swirl starts with our house-recipe vanilla base, blended live with
+        whatever's next to it. Prices in AED.</p>
+    </div>
+
+    <div class="wave wave--hero" aria-hidden="true">
+      <svg viewBox="0 0 1200 200" preserveAspectRatio="none">
+        <path d="M0,120 C100,80 200,160 300,120 C400,80 500,160 600,120 C700,80 800,160 900,120 C1000,80 1100,160 1200,120 L1200,200 L0,200 Z" fill="#f15e3b"/>
+        <path d="M0,120 C100,80 200,160 300,120 C400,80 500,160 600,120 C700,80 800,160 900,120 C1000,80 1100,160 1200,120" fill="none" stroke="#8f2f18" stroke-width="6" stroke-linecap="round" opacity="0.45"/>
+        <path d="M0,112 C100,72 200,152 300,112 C400,72 500,152 600,112 C700,72 800,152 900,112 C1000,72 1100,152 1200,112" fill="none" stroke="#fff8ef" stroke-width="10" stroke-linecap="round" opacity="0.9"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ============ REGULAR MENU ============ -->
+  <section class="menu-page-section section-pad" id="regular">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">The regular menu</p>
+        <h2>House swirls</h2>
+      </div>
+
+      <div class="menu-list">
+        <div class="menu-list__item">
+          <div class="menu-list__row">
+            <span class="menu-list__name">The Blondie</span>
+            <span class="menu-list__price">AED 42</span>
+          </div>
+          <p class="menu-list__desc">A slice of fudgy caramelised white chocolate blondie swirled into our house-recipe vanilla.</p>
+        </div>
+
+        <div class="menu-list__item">
+          <div class="menu-list__row">
+            <span class="menu-list__name">The Cheesecake Swirl</span>
+            <span class="menu-list__price">AED 42</span>
+          </div>
+          <p class="menu-list__desc">Golden Graham-infused vanilla ice cream with your choice of salted caramel, blueberry, or strawberry pie filling.</p>
+        </div>
+
+        <div class="menu-list__item">
+          <div class="menu-list__row">
+            <span class="menu-list__name">The Red Velvet</span>
+            <span class="menu-list__price">AED 42</span>
+          </div>
+          <p class="menu-list__desc">Cream cheese and vanilla ice cream infused with chunks of red velvet cake and white chocolate chips.</p>
+        </div>
+
+        <div class="menu-list__item">
+          <div class="menu-list__row">
+            <span class="menu-list__name">The Cookie in Cream</span>
+            <span class="menu-list__price">AED 42</span>
+          </div>
+          <p class="menu-list__desc">Chocolate chip or double choc cookie, your call.</p>
+        </div>
+
+        <div class="menu-list__item">
+          <div class="menu-list__row">
+            <span class="menu-list__name">The Tiramisu</span>
+            <span class="menu-list__price">AED 42</span>
+          </div>
+          <p class="menu-list__desc">Vanilla ice cream infused with single-origin soaked savoiardi biscuits and mascarpone.</p>
+        </div>
+
+        <div class="menu-list__item">
+          <div class="menu-list__row">
+            <span class="menu-list__name">PB&amp;J</span>
+            <span class="menu-list__price">AED 36.75</span>
+          </div>
+          <p class="menu-list__desc">Reese's Puffs, peanut butter, and blueberry jelly.</p>
+        </div>
+
+        <div class="menu-list__item">
+          <div class="menu-list__row">
+            <span class="menu-list__name">The Road Trip</span>
+            <span class="menu-list__price">AED 36.75</span>
+          </div>
+          <p class="menu-list__desc">Cinnamon Toast Crunch swirled into our house-recipe vanilla ice cream.</p>
+        </div>
+
+        <div class="menu-list__item">
+          <div class="menu-list__row">
+            <span class="menu-list__name">The Half Term</span>
+            <span class="menu-list__price">AED 36.75</span>
+          </div>
+          <p class="menu-list__desc">Rice Krispies, Cocoa Puffs &amp; marshmallow.</p>
+        </div>
+
+        <div class="menu-list__item">
+          <div class="menu-list__row">
+            <span class="menu-list__name">Captain's Choice</span>
+            <span class="menu-list__price">AED 36.75</span>
+          </div>
+          <p class="menu-list__desc">A double dose of Captain Crunch Berry cereal, no more, no less.</p>
+        </div>
+
+        <div class="menu-list__item">
+          <div class="menu-list__row">
+            <span class="menu-list__name">The Ruffle</span>
+            <span class="menu-list__price">AED 42</span>
+          </div>
+          <p class="menu-list__desc">Ruffle chips, peanut butter, and Reese's cups.</p>
+        </div>
+
+        <div class="menu-list__item">
+          <div class="menu-list__row">
+            <span class="menu-list__name">Not a McFlurry</span>
+            <span class="menu-list__price">AED 36.75</span>
+          </div>
+          <p class="menu-list__desc">Your choice of KitKat or Oreo.</p>
+        </div>
+
+        <div class="menu-list__item">
+          <div class="menu-list__row">
+            <span class="menu-list__name">The Brownie</span>
+            <span class="menu-list__price">AED 42</span>
+          </div>
+          <p class="menu-list__desc">A Tablier 88 brownie blended into our house-recipe vanilla ice cream.</p>
+        </div>
+
+        <div class="menu-list__item">
+          <div class="menu-list__row">
+            <span class="menu-list__name">The Fruit Swirl</span>
+            <span class="menu-list__price">AED 36.75</span>
+          </div>
+          <p class="menu-list__desc">Ask our team what fruit we're swirling this month.</p>
+        </div>
+
+        <div class="menu-list__item">
+          <div class="menu-list__row">
+            <span class="menu-list__name">Silly Rabbit</span>
+            <span class="menu-list__price">AED 36.75</span>
+          </div>
+          <p class="menu-list__desc">A double dose of Trix.</p>
+        </div>
+      </div>
+
+      <div class="menu-cta">
+        <div class="tag-cloud" style="justify-content:center;">
+          <span class="tag"><span class="tag__dot" style="background:#00ae34"></span>Cup o' Cereal — AED 15.75</span>
+          <span class="tag"><span class="tag__dot" style="background:#f15e3b"></span>Build Your Own Swirl — AED 36.75</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wave wave--divider" aria-hidden="true">
+    <svg viewBox="0 0 1200 200" preserveAspectRatio="none">
+      <path d="M0,120 C100,80 200,160 300,120 C400,80 500,160 600,120 C700,80 800,160 900,120 C1000,80 1100,160 1200,120 L1200,200 L0,200 Z" fill="#f15e3b"/>
+      <path d="M0,120 C100,80 200,160 300,120 C400,80 500,160 600,120 C700,80 800,160 900,120 C1000,80 1100,160 1200,120" fill="none" stroke="#8f2f18" stroke-width="6" stroke-linecap="round" opacity="0.45"/>
+      <path d="M0,112 C100,72 200,152 300,112 C400,72 500,152 600,112 C700,72 800,152 900,112 C1000,72 1100,152 1200,112" fill="none" stroke="#fff8ef" stroke-width="10" stroke-linecap="round" opacity="0.9"/>
+    </svg>
+  </div>
+
+  <!-- ============ PROTEIN SWIRL MENU ============ -->
+  <section class="menu-page-section is-protein section-pad" id="protein">
+    <div class="wrap">
+      <div class="section-head section-head--split">
+        <div>
+          <p class="eyebrow eyebrow--protein">Gym Swirls</p>
+          <h2>Protein swirl menu</h2>
+        </div>
+        <a class="link-arrow" href="protein-swirl.html">About Protein Swirl →</a>
+      </div>
+
+      <div class="menu-list">
+        <div class="menu-list__item">
+          <div class="menu-list__row">
+            <span class="menu-list__name">Whey Too Fruity</span>
+            <span class="menu-list__price">AED 40</span>
+          </div>
+          <p class="menu-list__desc">Fresh frozen fruit blended into our house-recipe vanilla with a pump of protein.</p>
+          <p class="menu-list__meta">280 kcal</p>
+        </div>
+
+        <div class="menu-list__item">
+          <div class="menu-list__row">
+            <span class="menu-list__name">It's Crunch Time</span>
+            <span class="menu-list__price">AED 42</span>
+          </div>
+          <p class="menu-list__desc">Frozen yoghurt blended with maple granola, topped with our homemade mixed berry compote.</p>
+          <p class="menu-list__meta">320 kcal</p>
+        </div>
+
+        <div class="menu-list__item">
+          <div class="menu-list__row">
+            <span class="menu-list__name">The Cereal Pump</span>
+            <span class="menu-list__price">AED 40</span>
+          </div>
+          <p class="menu-list__desc">Any of our cereals with a pump of protein, swirled into our house vanilla ice cream.</p>
+          <p class="menu-list__meta">280 kcal</p>
+        </div>
+
+        <div class="menu-list__item">
+          <div class="menu-list__row">
+            <span class="menu-list__name">Powernut Split</span>
+            <span class="menu-list__price">AED 40</span>
+          </div>
+          <p class="menu-list__desc">Peanut butter and chocolate flakes blended into our bulked-up house banana ice cream.</p>
+          <p class="menu-list__meta">Calories: don't ask</p>
+        </div>
+      </div>
+
+      <div class="menu-cta">
+        <span class="price-badge price-badge--protein">Build your own — add protein for AED 5</span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img class="footer-logo" src="assets/logo-orange.png" alt="Temple Creamery" width="180" height="50" />
+        <p>Your friendly local ice cream bar. Soft-serve, swirled live, in Al Wasl Road and Al
+          Khawaneej Walk Mall, Dubai.</p>
+        <a class="footer-social" href="https://www.instagram.com/templecreamery/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5.5"/><circle cx="12" cy="12" r="4.4"/><circle cx="17.6" cy="6.4" r="1.1" fill="currentColor" stroke="none"/></svg>
+          Instagram
+        </a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="menu.html">Full Menu</a></li>
+          <li><a href="gallery.html">Ice Cream Gallery</a></li>
+          <li><a href="protein-swirl.html">Protein Swirl</a></li>
+          <li><a href="index.html#story">Our Story</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Visit</h4>
+        <ul>
+          <li><a href="https://www.google.com/maps/place/Temple+Creamery/@25.1585324,55.2158941,759m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3e5f6bb6ce862853:0x67f703a2f07e4ff5!8m2!3d25.1585276!4d55.2184744!16s%2Fg%2F11p60p9w0g" target="_blank" rel="noopener">Al Wasl Road</a></li>
+          <li><a href="https://maps.app.goo.gl/r6bS455dHjFdGUzA7" target="_blank" rel="noopener">Al Khawaneej Walk Mall</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Temple Creamery. All swirls reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
